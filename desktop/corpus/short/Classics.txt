@@ -1,0 +1,41 @@
+# Anna Karenina
+Happy families are all alike; every unhappy family is unhappy in its own way.
+
+# Wuthering Heights
+I have just returned from a visit to my landlord - the solitary neighbour that I shall be troubled with.
+
+# Hamlet
+To be, or not to be, that is the question.
+
+# Macbeth
+Out, out, brief candle! Life's but a walking shadow.
+
+# Romeo and Juliet
+Good night, good night! Parting is such sweet sorrow, that I shall say good night till it be morrow.
+
+# The End of Gatsby
+So we beat on, boats against the current, borne back ceaselessly into the past.
+
+# The Raven
+Once upon a midnight dreary, while I pondered, weak and weary, over many a quaint and curious volume of forgotten lore.
+
+# The Sign of the Four
+When you have eliminated the impossible, whatever remains, however improbable, must be the truth.
+
+# Alice and the Cat
+"We're all mad here. I'm mad. You're mad."
+
+# The Importance of Being Earnest
+The truth is rarely pure and never simple.
+
+# Self-Reliance
+A foolish consistency is the hobgoblin of little minds.
+
+# Ozymandias
+Look on my Works, ye Mighty, and despair!
+
+# Julius Caesar
+Cowards die many times before their deaths; the valiant never taste of death but once.
+
+# The Last of a Tale
+It is a far, far better thing that I do, than I have ever done.

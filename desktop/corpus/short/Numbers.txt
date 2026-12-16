@@ -1,0 +1,41 @@
+# Phone Number
+Call me at 555-0173 after 6:30.
+
+# Countdown
+10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0
+
+# Receipt
+2 coffees, 1 bagel: $11.45
+
+# Locker
+Locker 284, code 31-7-19.
+
+# Score
+Final score: 27 to 24, with 0:03 on the clock.
+
+# Address
+1600 Pine Street, Suite 420, 19103
+
+# Recipe
+Bake at 350 for 45 minutes.
+
+# Square Numbers
+1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+
+# Lap Times
+1:42.6, 1:41.9, 1:43.2, 1:40.8
+
+# Dates
+07/20/1969, 11/09/1989, 01/01/2000
+
+# Percent
+Save 15% today, 25% on 2 items, or 40% on 5.
+
+# Primes
+2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47
+
+# Seats
+Row 12, seats 5, 6, 7, and 8, at 7:45.
+
+# Temperature
+It was 98 degrees at 4:00 and 61 by 9:30.

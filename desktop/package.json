@@ -1,0 +1,28 @@
+{
+  "name": "typewaffle",
+  "productName": "Typewaffle",
+  "version": "1.4.0",
+  "description": "Typing practice",
+  "author": "Nolan",
+  "private": true,
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "web": "node server.js",
+    "test": "node --test",
+    "build": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "local.typewaffle.app",
+    "productName": "Typewaffle",
+    "files": ["main.js", "server.js", "store.js", "public/**", "corpus/**", "build/icon.ico"],
+    "electronLanguages": ["en-US"],
+    "win": { "icon": "build/icon.ico", "target": "nsis" },
+    "nsis": { "oneClick": true, "createDesktopShortcut": "always", "artifactName": "Typewaffle Setup.exe" }
+  }
+}

@@ -1,0 +1,38 @@
+# The First Bug
+In 1947, engineers working on an early computer at Harvard pulled a dead moth out of a relay and taped it into the logbook. Beside it they wrote, "First actual case of bug being found." The word was already in use among engineers, which is why the joke was funny.
+
+# QWERTY
+The keys on your keyboard are in this order because of a machine that was sold in the 1870s. Nobody has ever proved that it is the best layout, and many people have built others. It stays because everyone already knows it, which is the strongest force in all of design.
+
+# Moon Computer
+The computer that guided Apollo to the Moon had about four kilobytes of working memory. Its programs were woven by hand, with copper wire threaded through or around tiny magnetic rings. A wire through the ring was a one, and a wire around it was a zero.
+
+# Have You Tried Turning It Off
+A computer that has been running for a long time collects small mistakes the way a pocket collects lint. Restarting it puts everything back to a state that somebody actually tested. It feels like giving up, but it is closer to washing your hands.
+
+# The First Website
+The first website went online in 1991, and it explained what a website was. It had no pictures and no colors to speak of. The man who wrote it worked at a physics lab, and he had put a note on his machine that said, in red ink, "This machine is a server. Do not power it down!"
+
+# Mechanical Keyboards
+Under each key is a small switch with a spring and a stem. Some click, some bump, and some slide straight down without a sound. People will spend months hunting for the right ones, and then spend the rest of the year explaining to their family why this keyboard is different from the last one.
+
+# Ada Lovelace
+In 1843, Ada Lovelace published a set of notes about a computing machine that had not been built. Among them were step by step instructions for calculating a series of numbers, often called the first computer program. She also guessed that such a machine might one day compose music.
+
+# Undersea Cables
+The cloud is at the bottom of the sea. Nearly all of the data that crosses between continents goes through cables about as thick as a garden hose, resting on the ocean floor. Ships go out to mend them when an anchor or an earthquake cuts one in two.
+
+# Password
+The most secure password is one that you cannot remember, and the least secure is one that you can. Long is better than clever. Four or five random words will beat a short jumble of symbols, and they are much easier to type before your first cup of coffee.
+
+# The Elevator
+Elevators were around for years before anyone trusted them. In 1853, Elisha Otis stood on a platform high above a crowd in New York and had the rope cut with an axe. The platform dropped a few inches and stopped. After that, cities began to grow upward.
+
+# Email
+The first email between two machines was sent in 1971, and the man who sent it could not remember what it said. It was probably just a row of keys. He also chose the @ sign to split the name from the place, since nobody was using it for much else.
+
+# Legacy Code
+Somewhere inside the system there is a function that nobody understands. The comment above it says only "do not remove." It was written eleven years ago by someone named Dave. We removed it once, on a Friday afternoon, and we do not talk about that weekend.
+
+# The Transistor
+The first transistor was about the size of your palm. Today a chip that could balance on a fingertip holds tens of billions of them. No other thing that people have ever made has been made in such numbers, and almost nobody has seen one.

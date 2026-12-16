@@ -1,0 +1,35 @@
+# Invoice
+Invoice 40718 is due on 03/15. The order came to 24 chairs at $86.50 each and 6 tables at $312.75 each, for a subtotal of $3,952.50. With tax at 7.25% the total is $4,239.06. Please call 555-0142 with any questions.
+
+# Flight Plan
+Flight 1847 leaves gate B22 at 6:45 and lands at 11:20, covering 2,475 miles at 36,000 feet. There are 189 seats in 32 rows. Row 14 has no window, and rows 15 and 16 do not recline.
+
+# Baking by Weight
+Use 500 grams of flour, 350 grams of water, 100 grams of starter, and 10 grams of salt. Rest for 30 minutes, fold 4 times over 3 hours, then bake for 20 minutes at 475 degrees and 25 more at 425.
+
+# Combination
+Turn right 4 times and stop at 38. Turn left 3 times and stop at 12. Turn right 2 times and stop at 67. Turn left until it catches at 90. If it fails, wait 15 minutes and start again from 0.
+
+# Box Score
+The home side won 108 to 97. Their center had 31 points, 14 rebounds, and 5 blocks in 38 minutes. They shot 41 of 86 from the floor, 9 of 27 from deep, and 17 of 21 from the line, in front of 18,624 fans.
+
+# Digits of Pi
+Pi begins 3.14159 26535 89793 23846 26433 83279 50288 41971 69399 37510 and it never ends and never repeats.
+
+# Planet Facts
+Mercury circles the Sun in 88 days, Venus in 225, Earth in 365, and Mars in 687. Jupiter takes 4,333 days, or almost 12 years. Neptune needs 165 years, so it has finished only 1 full lap since we found it in 1846.
+
+# Apartment Hunt
+Unit 305 is 742 square feet for $1,895 a month. Unit 611 is 810 square feet for $2,040. Parking is $125, pets are $35, and the deposit is $500. The lease runs for 12 months, or 18 months with a 4% discount.
+
+# Powers of Two
+2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536
+
+# Train Times
+Trains leave at 5:52, 6:17, 6:43, 7:08, 7:29, 7:51, 8:14, and 8:46. The 7:29 skips 3 stops and gets in at 8:05. On Sundays there are only 4 trains, at 9:30, 12:30, 3:30, and 6:30.
+
+# The Garden
+Plant 48 bulbs in 6 rows of 8, with 5 inches between bulbs and 14 inches between rows. Dig 7 inches down. Water every 3 days for 2 weeks, then every 10 days until around April 20.
+
+# Workout
+Warm up for 8 minutes. Then do 5 sets of 12 at 95 pounds, 4 sets of 8 at 135, and 3 sets of 5 at 185. Rest 90 seconds between sets. Finish with 1,500 meters in under 7 minutes and 30 seconds.

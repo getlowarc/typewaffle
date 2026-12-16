@@ -1,0 +1,41 @@
+# Hello World
+console.log("Hello, world!");
+
+# Arrow Function
+const double = (n) => n * 2;
+
+# Ternary
+const label = count === 1 ? "item" : "items";
+
+# Python Print
+for i in range(10): print(i, end=" ")
+
+# Select
+SELECT name, email FROM users WHERE id = 42;
+
+# Center a Div
+display: flex; align-items: center; justify-content: center;
+
+# Import
+import { readFile, writeFile } from "node:fs/promises";
+
+# Link Tag
+<a href="https://example.com" target="_blank">Read more</a>
+
+# Commit
+git add . && git commit -m "Fix typo"
+
+# Guard Clause
+if (!user || user.age < 18) return null;
+
+# Regex
+const digits = text.replace(/[^0-9]/g, "");
+
+# Lambda
+names.sort(key=lambda s: (len(s), s.lower()))
+
+# Include
+#include <stdio.h>
+
+# Spread
+const next = { ...state, open: !state.open };

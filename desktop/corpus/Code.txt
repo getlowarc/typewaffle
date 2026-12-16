@@ -1,0 +1,44 @@
+# For Loop
+for (let i = 0; i < items.length; i++) { if (items[i].price > 20) { total += items[i].price * 0.9; } }
+
+# Fetch
+const res = await fetch(`/api/users/${id}`); if (!res.ok) { throw new Error("Request failed: " + res.status); } const { name, email } = await res.json();
+
+# Python Function
+def average(values): return sum(values) / len(values) if values else 0.0
+
+# SQL Query
+SELECT c.name, COUNT(*) AS orders, SUM(o.total) AS spent FROM customers c JOIN orders o ON o.customer_id = c.id WHERE o.created_at >= '2024-01-01' GROUP BY c.name HAVING COUNT(*) > 3 ORDER BY spent DESC LIMIT 10;
+
+# CSS Card
+.card { display: grid; gap: 12px; padding: 16px 20px; border: 1px solid #ccc; border-radius: 8px; transition: transform 0.2s ease; } .card:hover { transform: translateY(-2px); }
+
+# Array Methods
+const top = scores.filter((s) => s.value >= 80).map((s) => ({ ...s, grade: "A" })).sort((a, b) => b.value - a.value).slice(0, 5);
+
+# Fibonacci
+function fib(n) { let [a, b] = [0, 1]; while (n-- > 0) { [a, b] = [b, a + b]; } return a; }
+
+# HTML Form
+<form action="/login" method="post"> <label for="user">Name</label> <input id="user" name="user" required> <button type="submit">Go</button> </form>
+
+# Python Comprehension
+squares = {n: n ** 2 for n in range(1, 11) if n % 2 == 0}; print(f"{len(squares)} items, max = {max(squares.values())}")
+
+# Try and Catch
+try { const data = JSON.parse(text); save(data); } catch (err) { console.error(`Bad input: ${err.message}`); } finally { setLoading(false); }
+
+# Shell
+cat access.log | grep "404" | awk '{ print $7 }' | sort | uniq -c | sort -rn | head -n 20 > missing.txt
+
+# C Pointers
+void swap(int *a, int *b) { int temp = *a; *a = *b; *b = temp; } int main(void) { int x = 3, y = 7; swap(&x, &y); printf("%d %d\n", x, y); return 0; }
+
+# Email Pattern
+const pattern = /^[\w.+-]+@[\w-]+\.[a-z]{2,}$/i; if (!pattern.test(email)) { errors.push("Invalid email"); }
+
+# JSON Config
+{ "name": "demo", "version": "1.4.2", "private": true, "scripts": { "dev": "node server.js --port=8080", "test": "node --test" } }
+
+# Class
+class Queue { #items = []; push(x) { this.#items.push(x); } pop() { return this.#items.shift(); } get size() { return this.#items.length; } }
